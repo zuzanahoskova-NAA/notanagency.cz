@@ -636,7 +636,10 @@
       .hero { grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr); padding-inline: 30px; }
       .hero-copy { padding-right: 28px; }
       html[lang="en"] .hero h1 { font-size: clamp(44px, 5.8vw, 60px); }
-      .about { grid-template-columns: minmax(70px, .24fr) minmax(220px, .75fr) minmax(0, 1.1fr); gap: 25px; }
+      .about { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: 28px; }
+      .about::before { grid-column: 1 / -1; grid-row: 1; position: static; }
+      .about-portrait { grid-column: 1; grid-row: 2; min-height: clamp(360px, 45vw, 430px); }
+      .about-content { grid-column: 2; grid-row: 2; }
       .results, .services, .collaboration, .references, .work > .wrap, .contact > .wrap { grid-template-columns: minmax(75px, .23fr) minmax(0, 1fr); column-gap: 32px; }
       .service { grid-template-columns: 38px minmax(150px, .75fr) minmax(0, 1fr); gap: 12px; }
     }
@@ -728,6 +731,30 @@
     }
     .results::before { display: none; }
     .results-head, .stats { grid-column: 1; }
+    @media (max-width: 680px) {
+      .hero-copy-text, .about-content p, .results-head > p, .services-intro > p,
+      .services-context, .service p, .collaboration-head p, .process-list p,
+      .work-head > p, .case-description, .references-head > p, .contact-copy {
+        font-size: 15px;
+      }
+      .stat p, .working-principle p, .proof-item span, .contact-details,
+      .contact-details strong {
+        font-size: 14px;
+      }
+      .contact-meta { font-size: 13px; }
+    }
+    @media (min-width: 681px) {
+      .hero-copy-text, .about-content p, .services-intro > p, .services-context,
+      .service p, .collaboration-head p, .process-list p, .case-description,
+      .contact-copy {
+        font-size: 16px;
+      }
+      .results-head > p, .stat p, .working-principle p, .work-head > p,
+      .proof-item span, .references-head > p, .contact-details {
+        font-size: 15px;
+      }
+      .contact-meta { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
