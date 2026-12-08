@@ -747,13 +747,25 @@
       .hero-copy-text, .about-content p, .services-intro > p, .services-context,
       .service p, .collaboration-head p, .process-list p, .case-description,
       .contact-copy {
-        font-size: 16px;
+        font-size: 15px;
       }
       .results-head > p, .stat p, .working-principle p, .work-head > p,
       .proof-item span, .references-head > p, .contact-details {
-        font-size: 15px;
+        font-size: 14px;
       }
       .contact-meta { font-size: 14px; }
+      .process {
+        grid-template-columns: minmax(0, 1fr);
+        column-gap: 0;
+      }
+      .process h3 {
+        position: static;
+        grid-column: 1;
+        max-width: 760px;
+        margin-bottom: 24px;
+        font-size: clamp(32px, 3.8vw, 46px);
+      }
+      .process-list { grid-column: 1; }
     }
   </style>
 </head>
